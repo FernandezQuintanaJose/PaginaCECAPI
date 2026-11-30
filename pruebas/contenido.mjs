@@ -54,8 +54,8 @@ revisar(await p.isVisible("#servicios-pendiente"), "en servicios sigue el aviso 
 await p.ir("historia.html");
 revisar(await p.isVisible("#historia-pendiente"), "en historia sigue el aviso de pendiente");
 await p.ir("contacto.html");
-revisar(await p.isVisible("#contacto-pendiente"), "en contacto sigue el aviso de por confirmar");
-revisar((await p.textContent("#contacto-datos")).includes("De 3 a 7 de la tarde"), "el horario es el del triptico (3 a 7)");
+revisar(await p.isHidden("#contacto-pendiente"), "el contacto ya esta confirmado y no muestra aviso");
+revisar((await p.textContent("#contacto-datos")).includes("Lunes a viernes, de 3 a 7 de la tarde"), "el horario es lunes a viernes de 3 a 7");
 await p.ir("familias.html");
 revisar(await p.locator("#braille tbody tr").count() === 26, "el abecedario braille tiene las 26 letras");
 revisar((await p.textContent("#braille tbody tr:first-child")).replace(/\s+/g, "").startsWith("A1") && (await p.textContent("#braille tbody tr:last-child")).replace(/\s+/g, "").startsWith("Z1356"), "A es el punto 1 y Z son los puntos 1 3 5 6");
