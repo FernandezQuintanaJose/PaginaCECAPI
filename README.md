@@ -12,15 +12,15 @@ La ficha del proyecto está en `docs/FICHA.md` y las reglas comunes del ecosiste
 | `aviso-privacidad.html` | Aviso de privacidad del sitio (borrador) |
 | `terminos.html` | Términos de uso (borrador) |
 | `404.html` | Página de error. Usa `<base href="/">` (dominio propio `cecapi-dgo.com`, ver `CNAME`) |
-| `assets/css/sitio.v6.css` | Estilos. Colores en variables de `:root`, con tema oscuro y contraste alto |
+| `assets/css/sitio.v7.css` | Estilos. Colores en variables de `:root`, con tema oscuro y contraste alto |
 | `assets/js/preferencias.v4.js` | Tema (automático, claro u oscuro), tamaño de texto y contraste alto (se guardan solo en el navegador) |
 | `assets/js/lectura.v2.js` | Botón "Escuchar esta página" con la voz del navegador |
 | `assets/fuentes/` | Atkinson Hyperlegible, licencia SIL OFL 1.1 (`LICENCIA-OFL.txt`) |
-| `assets/js/galeria.v2.js` | Collage de fotos: lee `datos/galeria.v1.json` |
+| `assets/js/galeria.v3.js` | Collage de fotos: lee `datos/galeria.v1.json` |
 | `datos/galeria.v1.json` | Lista de fotos (vacía por ahora). Cada foto: archivo, descripción, pie, sección y autorización si aparecen personas |
 | `datos/sitio.v1.json`, `servicios.v1.json`, `equipo.v1.json` | Textos, servicios y equipo que se pintan en la página de inicio |
 | `assets/js/validar.v1.js` | Reglas del contenido (las usan la página y el editor) |
-| `assets/js/contenido.v1.js` | Pinta esos datos en `index.html`; si un archivo falla, la sección se queda como está |
+| `assets/js/contenido.v2.js` | Pinta esos datos en `index.html`; si un archivo falla, la sección se queda como está |
 | `admin/index.html` | Editor para agregar, editar, ocultar, quitar y ordenar el contenido. Ver `docs/CONTENIDO.md` |
 | `assets/fotos/` | Aquí van las fotos |
 | `pruebas/` | Servidor local y pruebas |

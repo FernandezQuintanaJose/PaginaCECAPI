@@ -6,10 +6,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" href="assets/img/sello-cecapi-160.png">
   <title>Página no encontrada, CECAPI</title>
   <meta name="description" content="Página no encontrada.">
   <link rel="preload" href="assets/fuentes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/sitio.v6.css">
+  <link rel="stylesheet" href="assets/css/sitio.v7.css">
   <script src="assets/js/preferencias.v4.js"></script>
   <script src="assets/js/lectura.v2.js" defer></script>
 </head>
@@ -18,17 +19,17 @@
 
   <header class="cabecera">
     <div class="contenedor">
-      <a class="marca" href="./">CECAPI</a>
+      <a class="marca" href="./"><img src="assets/img/sello-cecapi-160.png" alt="" width="48" height="48">CECAPI</a>
       <button type="button" id="abrir-ajustes" class="boton-ajustes" aria-expanded="false" aria-controls="panel-ajustes" hidden>Ajustes de lectura</button>
       <nav class="navegacion" aria-label="Principal">
         <ul>
           <li><a href="./">Inicio</a></li>
-          <li><a href="./#historia">Historia</a></li>
-          <li><a href="./#servicios">Servicios</a></li>
-          <li><a href="./#gente">Nuestra gente</a></li>
-          <li><a href="./#familias">Familias</a></li>
-          <li><a href="./#contacto">Contacto</a></li>
-          <li><a href="./#asistente">Asistente</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="gente.html">Nuestra gente</a></li>
+          <li><a href="familias.html">Familias</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="https://alia-invidentes.com/">Asistente ALIA</a></li>
         </ul>
       </nav>
     </div>
@@ -46,8 +47,7 @@
       <div class="bloque-ajuste">
         <p class="rotulo" id="rotulo-tema">Tema de color</p>
         <div class="grupo" role="group" aria-labelledby="rotulo-tema">
-          <button type="button" data-tema-boton="auto" aria-pressed="true">Automático</button>
-          <button type="button" data-tema-boton="claro" aria-pressed="false">Claro</button>
+          <button type="button" data-tema-boton="auto" aria-pressed="true">Claro</button>
           <button type="button" data-tema-boton="oscuro" aria-pressed="false">Oscuro</button>
         </div>
       </div>

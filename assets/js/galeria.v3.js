@@ -41,7 +41,7 @@
         }
         if (instalaciones.length) {
           pintar(document.getElementById("instalaciones-galeria"), instalaciones);
-          if (window.CecapiSitio) window.CecapiSitio.mostrarSeccion("instalaciones", "Instalaciones", "contacto");
+          if (window.CecapiSitio) window.CecapiSitio.mostrarSeccion("instalaciones");
           else document.getElementById("instalaciones").hidden = false;
         }
       })

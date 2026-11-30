@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" href="assets/img/sello-cecapi-160.png">
+  <title>Contacto y horario | CECAPI</title>
+  <meta name="description" content="Dirección, teléfono, horario y correo de CECAPI en Durango.">
+  <link rel="preload" href="assets/fuentes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/sitio.v7.css">
+  <link rel="stylesheet" href="assets/css/contenido.v1.css">
+  <script src="assets/js/preferencias.v4.js"></script>
+  <script src="assets/js/lectura.v2.js" defer></script>
+  <script src="assets/js/validar.v1.js" defer></script>
+  <script src="assets/js/contenido.v2.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="./"><img src="assets/img/sello-cecapi-160.png" alt="" width="48" height="48">CECAPI</a>
+      <button type="button" id="abrir-ajustes" class="boton-ajustes" aria-expanded="false" aria-controls="panel-ajustes" hidden>Ajustes de lectura</button>
+      <nav class="navegacion" aria-label="Principal">
+        <ul>
+          <li><a href="./">Inicio</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="gente.html">Nuestra gente</a></li>
+          <li><a href="familias.html">Familias</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+          <li><a href="https://alia-invidentes.com/">Asistente ALIA</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div id="panel-ajustes" class="panel-ajustes" hidden>
+    <div class="contenedor">
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-texto">Tamaño del texto</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-texto">
+          <button type="button" id="texto-menos">Más chico</button>
+          <button type="button" id="texto-mas">Más grande</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-tema">Tema de color</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-tema">
+          <button type="button" data-tema-boton="auto" aria-pressed="true">Claro</button>
+          <button type="button" data-tema-boton="oscuro" aria-pressed="false">Oscuro</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-contraste">Contraste</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-contraste">
+          <button type="button" id="contraste" aria-pressed="false">Contraste alto</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-voz">Lectura en voz alta</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-voz">
+          <button type="button" id="escuchar" aria-pressed="false">Escuchar esta página</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p id="aviso-ajustes" class="solo-lector" role="status"></p>
+  <div id="controles-lectura" class="barra-lectura" hidden>
+    <div class="contenedor">
+      <button type="button" id="lectura-repetir">Repetir párrafo</button>
+      <button type="button" id="lectura-siguiente">Siguiente párrafo</button>
+      <button type="button" id="lectura-detener">Detener lectura</button>
+    </div>
+  </div>
+
+  <main id="contenido" tabindex="-1">
+    <div class="titulo-pagina">
+      <div class="contenedor">
+        <h1>Contacto y horario</h1>
+        <p>Dónde estamos y cómo comunicarte.</p>
+      </div>
+    </div>
+    <div class="guia" aria-hidden="true"></div>
+
+    <div class="contenedor interior">
+      <section id="contacto" aria-label="Datos de contacto">
+        <dl id="contacto-datos" class="datos">
+          <dt>Dirección</dt>
+          <dd>Calle Jacarandá 1603, colonia Valle Florido, código postal 34226, Durango, Durango.</dd>
+          <dt>Teléfono</dt>
+          <dd><a href="tel:+526184550146">618 455 0146</a></dd>
+          <dt>Horario</dt>
+          <dd>De 3 a 7 de la tarde.</dd>
+          <dt>Correo</dt>
+          <dd><a href="mailto:cecapi.ac@gmail.com">cecapi.ac@gmail.com</a></dd>
+        </dl>
+        <p><a id="contacto-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Jacarand%C3%A1%201603%2C%20Valle%20Florido%2C%2034226%20Durango%2C%20Dgo.">Abrir la dirección en Google Maps</a> (se abre otro sitio).</p>
+        <ul id="contacto-enlaces" class="lista-enlaces" hidden></ul>
+        <p id="contacto-pendiente" class="pendiente">Datos pendientes de confirmación por CECAPI. Llama antes de acudir.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <ul>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto y horario</a></li>
+        <li><a href="aviso-privacidad.html">Aviso de privacidad</a></li>
+        <li><a href="terminos.html">Términos de uso</a></li>
+      </ul>
+      <p>Centro de Capacitación para Invidentes A. C., Durango.</p>
+    </div>
+  </footer>
+</body>
+</html>

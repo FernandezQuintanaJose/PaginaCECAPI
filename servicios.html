@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" href="assets/img/sello-cecapi-160.png">
+  <title>Servicios | CECAPI</title>
+  <meta name="description" content="Servicios gratuitos de CECAPI para personas ciegas y con baja visión en Durango.">
+  <link rel="preload" href="assets/fuentes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/sitio.v7.css">
+  <link rel="stylesheet" href="assets/css/contenido.v1.css">
+  <script src="assets/js/preferencias.v4.js"></script>
+  <script src="assets/js/lectura.v2.js" defer></script>
+  <script src="assets/js/validar.v1.js" defer></script>
+  <script src="assets/js/contenido.v2.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="./"><img src="assets/img/sello-cecapi-160.png" alt="" width="48" height="48">CECAPI</a>
+      <button type="button" id="abrir-ajustes" class="boton-ajustes" aria-expanded="false" aria-controls="panel-ajustes" hidden>Ajustes de lectura</button>
+      <nav class="navegacion" aria-label="Principal">
+        <ul>
+          <li><a href="./">Inicio</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="servicios.html" aria-current="page">Servicios</a></li>
+          <li><a href="gente.html">Nuestra gente</a></li>
+          <li><a href="familias.html">Familias</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="https://alia-invidentes.com/">Asistente ALIA</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div id="panel-ajustes" class="panel-ajustes" hidden>
+    <div class="contenedor">
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-texto">Tamaño del texto</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-texto">
+          <button type="button" id="texto-menos">Más chico</button>
+          <button type="button" id="texto-mas">Más grande</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-tema">Tema de color</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-tema">
+          <button type="button" data-tema-boton="auto" aria-pressed="true">Claro</button>
+          <button type="button" data-tema-boton="oscuro" aria-pressed="false">Oscuro</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-contraste">Contraste</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-contraste">
+          <button type="button" id="contraste" aria-pressed="false">Contraste alto</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-voz">Lectura en voz alta</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-voz">
+          <button type="button" id="escuchar" aria-pressed="false">Escuchar esta página</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p id="aviso-ajustes" class="solo-lector" role="status"></p>
+  <div id="controles-lectura" class="barra-lectura" hidden>
+    <div class="contenedor">
+      <button type="button" id="lectura-repetir">Repetir párrafo</button>
+      <button type="button" id="lectura-siguiente">Siguiente párrafo</button>
+      <button type="button" id="lectura-detener">Detener lectura</button>
+    </div>
+  </div>
+
+  <main id="contenido" tabindex="-1">
+    <div class="titulo-pagina">
+      <div class="contenedor">
+        <h1>Servicios</h1>
+        <p>Capacitación y apoyo para niños, jóvenes y adultos.</p>
+      </div>
+    </div>
+    <div class="guia" aria-hidden="true"></div>
+
+    <div class="contenedor interior">
+      <section id="servicios" aria-label="Lista de servicios">
+        <p class="destacado">Todos los servicios de CECAPI son gratuitos. Es una institución sin fines de lucro.</p>
+        <ul class="lista-servicios">
+          <li>Cocina</li>
+          <li>Encuadernación</li>
+          <li>Educación física</li>
+          <li>Computación</li>
+          <li>Elaboración de piñatas</li>
+          <li>Aprendizaje de ciclismo</li>
+          <li>Técnicas de orientación y movilidad</li>
+          <li>Manualidades</li>
+          <li>Música</li>
+          <li>Ábaco</li>
+          <li>Sistema braille</li>
+          <li>Apoyo pedagógico</li>
+          <li>Inglés</li>
+          <li>Eficiencia visual</li>
+          <li>Teatro y danza</li>
+        </ul>
+        <p id="servicios-pendiente" class="pendiente">Horarios, requisitos y detalles de cada servicio están por confirmar. Pregunta por teléfono antes de acudir.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <ul>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto y horario</a></li>
+        <li><a href="aviso-privacidad.html">Aviso de privacidad</a></li>
+        <li><a href="terminos.html">Términos de uso</a></li>
+      </ul>
+      <p>Centro de Capacitación para Invidentes A. C., Durango.</p>
+    </div>
+  </footer>
+</body>
+</html>

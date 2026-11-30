@@ -19,7 +19,7 @@ async function abrir(fotos) {
   const pagina = await (await navegador.newContext()).newPage();
   await pagina.route("**/datos/galeria.v1.json", (r) => r.fulfill({ json: { fotos } }));
   await pagina.route("**/assets/fotos/**", (r) => r.fulfill({ contentType: "image/png", body: PIXEL }));
-  await pagina.goto(URL_SITIO, { waitUntil: "networkidle" });
+  await pagina.goto(URL_SITIO + "gente.html", { waitUntil: "networkidle" });
   return pagina;
 }
 

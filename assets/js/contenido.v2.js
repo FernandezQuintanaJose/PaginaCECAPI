@@ -31,21 +31,12 @@
   }
 
   // Muestra una sección que empieza oculta y agrega su enlace al menú, antes del de "antesDe".
-  // Lo usa también galeria.v2.js.
+  // Lo usa también galeria.v3.js.
   window.CecapiSitio = {
-    mostrarSeccion: function (id, textoMenu, antesDe) {
+    mostrarSeccion: function (id) {
       var seccion = $(id);
       if (!seccion) return;
       seccion.hidden = false;
-      var lista = document.querySelector(".navegacion ul");
-      if (!lista || lista.querySelector('a[href="./#' + id + '"]')) return;
-      var li = document.createElement("li");
-      var a = document.createElement("a");
-      a.href = "./#" + id;
-      a.textContent = textoMenu;
-      li.appendChild(a);
-      var referencia = antesDe && lista.querySelector('a[href="./#' + antesDe + '"]');
-      lista.insertBefore(li, referencia ? referencia.parentNode : null);
     }
   };
 
@@ -63,7 +54,7 @@
     if (contacto.horario) filas.push(["Horario", contacto.horario]);
     if (contacto.correo) filas.push(["Correo", contacto.correo, "mailto:" + contacto.correo]);
     if (contacto.comoLlegar) filas.push(["Cómo llegar", contacto.comoLlegar]);
-    if (filas.length) {
+    if (filas.length && $("contacto-datos")) {
       var lista = $("contacto-datos");
       lista.textContent = "";
       filas.forEach(function (fila) {
@@ -75,7 +66,7 @@
     }
     var mapa = $("contacto-mapa");
     if (mapa && contacto.direccion) mapa.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(contacto.direccion);
-    if (contacto.enlaces.length) {
+    if (contacto.enlaces.length && $("contacto-enlaces")) {
       var enlaces = $("contacto-enlaces");
       enlaces.textContent = "";
       contacto.enlaces.forEach(function (e) {
@@ -91,9 +82,9 @@
   }
 
   function pintarSitio(sitio) {
-    if (sitio.lema) $("lema").textContent = sitio.lema;
+    if (sitio.lema && $("lema")) $("lema").textContent = sitio.lema;
 
-    if (sitio.mision || sitio.vision) {
+    if ((sitio.mision || sitio.vision) && $("quienes-texto")) {
       var caja = $("quienes-texto");
       caja.textContent = "";
       [["Misión", sitio.mision], ["Visión", sitio.vision]].forEach(function (par) {
@@ -101,22 +92,23 @@
         caja.appendChild(elemento("h3", par[0]));
         caja.appendChild(elemento("p", par[1]));
       });
-      window.CecapiSitio.mostrarSeccion("quienes", "Quiénes somos", "historia");
+      window.CecapiSitio.mostrarSeccion("quienes");
     }
 
-    if (sitio.historia.length) {
+    if (sitio.historia.length && $("historia-pendiente")) {
       var aviso = $("historia-pendiente");
       sitio.historia.forEach(function (texto) { aviso.parentNode.insertBefore(elemento("p", texto), aviso); });
       aviso.hidden = true;
     }
 
     pintarContacto(sitio.contacto);
-    $("contacto-pendiente").hidden = sitio.revisado.contacto;
-    $("servicios-pendiente").hidden = sitio.revisado.servicios;
+    if ($("contacto-pendiente")) $("contacto-pendiente").hidden = sitio.revisado.contacto;
+    if ($("servicios-pendiente")) $("servicios-pendiente").hidden = sitio.revisado.servicios;
   }
 
   function pintarServicios(servicios) {
     var lista = document.querySelector("#servicios .lista-servicios");
+    if (!lista) return;
     lista.textContent = "";
     lista.hidden = servicios.length === 0;
     servicios.forEach(function (s) {
@@ -125,7 +117,7 @@
         .filter(function (par) { return par[1]; });
       if (!detalles.length && !s.descripcion && !s.foto) { li.textContent = s.nombre; lista.appendChild(li); return; }
       li.className = "detallado";
-      li.appendChild(elemento("h3", s.nombre));
+      li.appendChild(elemento("h2", s.nombre));
       if (s.foto) li.appendChild(foto(s.foto, s.fotoAlt, "foto-servicio"));
       if (s.descripcion) li.appendChild(elemento("p", s.descripcion));
       if (detalles.length) {
@@ -138,15 +130,15 @@
   }
 
   function pintarEquipo(personas) {
-    if (!personas.length) return;
+    if (!personas.length || !$("equipo")) return;
     var caja = $("equipo");
     caja.textContent = "";
-    caja.appendChild(elemento("h3", "El equipo"));
+    caja.appendChild(elemento("h2", "El equipo"));
     var lista = elemento("ul", null, "equipo");
     personas.forEach(function (p) {
       var li = elemento("li");
       if (p.foto) li.appendChild(foto(p.foto, p.fotoAlt));
-      li.appendChild(elemento("h4", p.nombre));
+      li.appendChild(elemento("h3", p.nombre));
       li.appendChild(elemento("p", p.cargo, "cargo"));
       if (p.descripcion) li.appendChild(elemento("p", p.descripcion));
       lista.appendChild(li);

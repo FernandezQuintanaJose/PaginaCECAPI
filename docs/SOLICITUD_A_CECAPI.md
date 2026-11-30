@@ -15,8 +15,8 @@ No hace falta tener todo de una vez. Las cosas marcadas como **Prioridad 1** son
 - [ ] Nombre completo y oficial de la asociación, tal como debe aparecer.
 - [ ] Una o dos frases que resuman qué es CECAPI, con sus palabras. Hoy el sitio dice: "Asociación civil sin fines de lucro en Durango. Atiende a personas ciegas y con baja visión. Todos sus servicios son gratuitos." ¿Es correcto?
 - [ ] Misión y visión, si las tienen escritas (si no existen, no hace falta inventarlas).
-- [ ] Su logotipo oficial, en el archivo más grande y limpio que tengan (de preferencia PNG con fondo transparente, o el archivo original del diseñador). Si no tienen logotipo, avísennos.
-- [ ] Colores que usan en su imagen (por ejemplo, en sus lonas o credenciales). Hoy usamos verde y blanco por una indicación que no hemos podido confirmar con ustedes.
+- [x] Logotipo oficial: recibido (escaneo del sello). Si tienen el archivo original del diseñador, en mejor calidad, nos ayudaría.
+- [ ] Colores que usan en su imagen (por ejemplo, en sus lonas o credenciales). Hoy usamos verde y blanco, los colores de su sello, con un acento dorado.
 
 ### A2. Historia (Prioridad 2)
 No encontramos información verificable, así que la necesitamos de ustedes:
@@ -41,8 +41,8 @@ Hoy el sitio lista 15: los 14 del tríptico de CECAPI (piñatas, cocina, encuade
 Estos datos salieron de Google Maps el 24 de octubre. Por favor confirmen o corrijan:
 - [ ] Dirección: calle Jacarandá 1603, colonia Valle Florido, Durango. **El código postal es 34226 en Google Maps, pero el directorio de Banxico dice 34234.** ¿Cuál es el correcto?
 - [ ] Teléfono principal: 618 455 0146. Banxico lista además el **618 455 4155**. ¿Es de CECAPI y se puede publicar?
-- [ ] Horario de atención: lunes a viernes, de 2 a 7 de la tarde. ¿Es el mismo para todos los servicios?
-- [ ] Un **correo electrónico oficial** de contacto (si no hay, avísennos).
+- [ ] Horario de atención: el tríptico dice de 3 a 7 de la tarde. ¿Qué días? ¿Es el mismo para todos los servicios?
+- [ ] Correo de contacto: el tríptico dice cecapi.ac@gmail.com. ¿Es el oficial y se puede publicar?
 - [ ] WhatsApp, Facebook u otras redes que quieran enlazar. Solo las que realmente atiendan.
 - [ ] Indicaciones para llegar y referencias (por ejemplo, rutas de transporte cercanas, si hay rampa o acceso para sillas de ruedas). Es útil para quien llega por primera vez.
 
