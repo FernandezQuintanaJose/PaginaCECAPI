@@ -32,10 +32,10 @@
 .braille, .placa figcaption { display: none; }
 .guia { display: none; }
 
-/* Lo esencial: tres tarjetas que suben sobre la portada. La sección siguiente no pinta franja
-   encima de su sombra. */
+/* Lo esencial: tres tarjetas completas sobre blanco, separadas de la portada (así el fondo verde no las parte).
+   La sección siguiente no pinta franja encima de su sombra. */
 main > .contenedor > #accesos { box-shadow: none; clip-path: none; }
-.hechos { gap: 1rem; border: 0 !important; margin-top: -2rem; position: relative; }
+.hechos { gap: 1rem; border: 0 !important; margin-top: 2.5rem; }
 .hechos li, .hechos li:first-child { background: var(--papel); border: 1px solid var(--borde) !important; border-radius: 1.25rem; padding: 1.5rem; box-shadow: 0 14px 30px rgba(15, 77, 48, 0.1); }
 
 main > .contenedor > section > h2::after { width: 2.5rem; border-radius: 999px; }
