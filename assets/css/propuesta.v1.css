@@ -1,0 +1,65 @@
+/* Propuesta B, "Sello": institucional clásico. Blanco, verde y nada más.
+   Títulos con serifas, como las letras del sello; menú en una barra verde; sin franjas ni dorado. */
+
+:root:not([data-tema="oscuro"]):not([data-contraste="alto"]) {
+  --tinta: #1b241f;
+  --suave: #ffffff;
+  --borde: #cfdcd3;
+  --acento: #0f5c37;
+  --foco: #0f5c37;
+  --resalte: #e3f0e7;
+  --marino: #0d4a2d;
+  --marino-2: #0f5c37;
+  --guia: #0f5c37;
+}
+
+h1, h2, h3, .marca, .hechos strong, .accesos strong { font-family: Georgia, "Times New Roman", serif; letter-spacing: 0; }
+
+/* Encabezado: sello y nombre centrados; el menú es una barra verde de lado a lado. */
+.cabecera { border-top: 0; border-bottom: 0; }
+.cabecera .contenedor { justify-content: center; padding-top: 1.25rem; padding-bottom: 0; }
+.marca { order: 1; flex: 1 1 100%; flex-wrap: wrap; min-width: 0; justify-content: center; font-size: 2.25rem; letter-spacing: 0.08em; color: var(--acento); }
+/* El sello se limita al ancho de la pantalla: con letra grande en un celular no empuja la página. */
+.marca img { width: min(5rem, 22vw); height: min(5rem, 22vw); box-shadow: none; }
+.boton-ajustes { order: 2; margin: 0 auto; }
+/* border-image pinta la barra de lado a lado en una sola capa: sin uniones. */
+.navegacion { order: 3; flex: 1 1 100%; margin-top: 0.75rem; border-image: linear-gradient(var(--marino), var(--marino)) fill 0 // 0 100vmax; }
+.navegacion ul { justify-content: center; gap: 0; margin: 0; }
+.navegacion a { color: #ffffff; padding: 0.85rem 1.1rem; border-bottom-width: 0; }
+.navegacion a:hover { background: rgba(255, 255, 255, 0.12); }
+.navegacion a[aria-current="page"] { background: #ffffff; color: var(--marino); }
+.navegacion :focus-visible { outline-color: #ffffff; outline-offset: -4px; }
+
+/* Portada blanca: el sello a la izquierda y el texto a la derecha. */
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .franja { background: #ffffff; color: var(--tinta); border-bottom: 0.25rem double var(--marino); }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .franja p { color: var(--tinta); }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .franja h1 { color: var(--marino); }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .franja .boton { border-color: var(--marino); color: var(--marino); }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .franja .boton-principal { background: var(--marino); color: #ffffff; }
+.franja :focus-visible { outline-color: var(--foco); }
+@media (min-width: 62rem) {
+  .franja .contenedor { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+  .franja .placa { order: -1; }
+}
+.placa { background: none; border: 0; padding: 0; }
+.sello { width: min(100%, 22rem); margin: 0 auto; box-shadow: 0 0 0 1px var(--borde); }
+.braille, .placa figcaption { display: none; }
+.guia { display: none; }
+
+/* Secciones blancas separadas por una línea; el título centrado arriba. */
+#servicios, #familias, #contacto { --banda: var(--papel) !important; }
+main > .contenedor > section + section { border-top: 1px solid var(--borde); }
+main > .contenedor > section > h2::after { width: 100%; max-width: 6rem; height: 0.1875rem; }
+.hechos { text-align: center; }
+.hechos li:first-child { padding-left: 1.75rem; }
+
+/* Páginas interiores: banda blanca con el título en verde. */
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .titulo-pagina { background: #ffffff; color: var(--marino); border-bottom: 0.25rem double var(--marino); text-align: center; }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .titulo-pagina p { color: var(--tinta); }
+
+.lista-servicios { gap: 0 2rem; }
+.lista-servicios li { background: none; border: 0; border-bottom: 1px solid var(--borde); border-radius: 0; padding-left: 0; }
+.accesos a { text-align: center; border-top-width: 1px; border-color: var(--marino); border-radius: 0.25rem; }
+.cita { background: none; color: var(--tinta); border-top: 0.25rem double var(--marino); border-bottom: 0.25rem double var(--marino); border-radius: 0; text-align: center; }
+.cita footer { color: var(--acento); }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) #asistente .boton-principal { background: #ffffff; border-color: #ffffff; color: #0d4a2d; }
