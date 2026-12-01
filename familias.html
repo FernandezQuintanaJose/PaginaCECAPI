@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" href="assets/img/sello-cecapi-160.png">
+  <title>Familias y maestros | CECAPI</title>
+  <meta name="description" content="Señales de un problema visual, apoyo a maestros y abecedario braille.">
+  <link rel="preload" href="assets/fuentes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/sitio.v7.css">
+  <link rel="stylesheet" href="assets/css/contenido.v1.css">
+  <link rel="stylesheet" href="assets/css/propuesta.v1.css">
+  <script src="assets/js/preferencias.v4.js"></script>
+  <script src="assets/js/lectura.v2.js" defer></script>
+  <script src="assets/js/validar.v1.js" defer></script>
+  <script src="assets/js/contenido.v2.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="./"><img src="assets/img/sello-cecapi-160.png" alt="" width="48" height="48">CECAPI</a>
+      <button type="button" id="abrir-ajustes" class="boton-ajustes" aria-expanded="false" aria-controls="panel-ajustes" hidden>Ajustes de lectura</button>
+      <nav class="navegacion" aria-label="Principal">
+        <ul>
+          <li><a href="./">Inicio</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="gente.html">Nuestra gente</a></li>
+          <li><a href="familias.html" aria-current="page">Familias</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="https://alia-invidentes.com/">Asistente ALIA</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div id="panel-ajustes" class="panel-ajustes" hidden>
+    <div class="contenedor">
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-texto">Tamaño del texto</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-texto">
+          <button type="button" id="texto-menos">Más chico</button>
+          <button type="button" id="texto-mas">Más grande</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-tema">Tema de color</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-tema">
+          <button type="button" data-tema-boton="auto" aria-pressed="true">Claro</button>
+          <button type="button" data-tema-boton="oscuro" aria-pressed="false">Oscuro</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-contraste">Contraste</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-contraste">
+          <button type="button" id="contraste" aria-pressed="false">Contraste alto</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-voz">Lectura en voz alta</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-voz">
+          <button type="button" id="escuchar" aria-pressed="false">Escuchar esta página</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p id="aviso-ajustes" class="solo-lector" role="status"></p>
+  <div id="controles-lectura" class="barra-lectura" hidden>
+    <div class="contenedor">
+      <button type="button" id="lectura-repetir">Repetir párrafo</button>
+      <button type="button" id="lectura-siguiente">Siguiente párrafo</button>
+      <button type="button" id="lectura-detener">Detener lectura</button>
+    </div>
+  </div>
+
+  <main id="contenido" tabindex="-1">
+    <div class="titulo-pagina">
+      <div class="contenedor">
+        <h1>Para familias y maestros</h1>
+        <p>Señales de alerta, apoyo en la escuela y el abecedario braille.</p>
+      </div>
+    </div>
+    <div class="guia" aria-hidden="true"></div>
+
+    <div class="contenedor interior">
+      <section id="familias" aria-label="Señales y apoyo">
+        <h2>Señales que pueden indicar un problema visual</h2>
+        <p>Si observas que tu hijo o hija tiene alguna de estas señales, puede presentar un problema visual:</p>
+        <ul>
+          <li>Tropieza o choca con frecuencia al caminar o correr.</li>
+          <li>Tiene dolores de cabeza.</li>
+          <li>Se frota los ojos, o los tiene enrojecidos y con lágrimas.</li>
+          <li>Confunde o invierte letras o palabras, o sube y baja de la línea al escribir.</li>
+          <li>Parpadea o hace esfuerzo al leer.</li>
+          <li>Le molesta la luz.</li>
+          <li>Sostiene los objetos muy cerca del rostro.</li>
+        </ul>
+        <p>Si notas los ojos desviados, la pupila blanca o gris, o movimientos rápidos de los ojos, consulta pronto a un médico.</p>
+        <p>Algunos problemas de la vista no dan señales; conviene revisar la vista aunque no haya molestias.</p>
+        <p class="destacado">Esto no es un diagnóstico. Si tienes dudas, acude a CECAPI o con una persona especialista en salud visual.</p>
+        <h2>Si eres maestra o maestro</h2>
+        <p>Acude a CECAPI. Ofrece asesorías, valoración, apoyo pedagógico y material didáctico especial.</p>
+        <blockquote class="cita">
+          <p>La mejor forma de agradecer por nuestra vista es brindar una mano de ayuda a aquellos que carecen de ella.</p>
+          <footer>Helen Keller</footer>
+        </blockquote>
+        <p id="familias-pendiente">Información tomada del tríptico de CECAPI.</p>
+      </section>
+
+      <section id="braille" aria-labelledby="titulo-braille">
+        <h2 id="titulo-braille">Abecedario braille</h2>
+        <p>Cada letra se forma con puntos en una celda de dos columnas y tres filas. Los puntos se numeran del 1 al 3 en la columna izquierda, de arriba abajo, y del 4 al 6 en la derecha.</p>
+        <details class="plegable">
+          <summary>Ver las 26 letras</summary>
+        <table class="tabla-braille">
+          <caption>Letras de la A a la Z y sus puntos en relieve</caption>
+          <thead><tr><th scope="col">Letra</th><th scope="col">Puntos</th><th scope="col">Dibujo</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A</th><td>1</td><td aria-hidden="true" class="celda-braille">⠁</td></tr>
+            <tr><th scope="row">B</th><td>1 2</td><td aria-hidden="true" class="celda-braille">⠃</td></tr>
+            <tr><th scope="row">C</th><td>1 4</td><td aria-hidden="true" class="celda-braille">⠉</td></tr>
+            <tr><th scope="row">D</th><td>1 4 5</td><td aria-hidden="true" class="celda-braille">⠙</td></tr>
+            <tr><th scope="row">E</th><td>1 5</td><td aria-hidden="true" class="celda-braille">⠑</td></tr>
+            <tr><th scope="row">F</th><td>1 2 4</td><td aria-hidden="true" class="celda-braille">⠋</td></tr>
+            <tr><th scope="row">G</th><td>1 2 4 5</td><td aria-hidden="true" class="celda-braille">⠛</td></tr>
+            <tr><th scope="row">H</th><td>1 2 5</td><td aria-hidden="true" class="celda-braille">⠓</td></tr>
+            <tr><th scope="row">I</th><td>2 4</td><td aria-hidden="true" class="celda-braille">⠊</td></tr>
+            <tr><th scope="row">J</th><td>2 4 5</td><td aria-hidden="true" class="celda-braille">⠚</td></tr>
+            <tr><th scope="row">K</th><td>1 3</td><td aria-hidden="true" class="celda-braille">⠅</td></tr>
+            <tr><th scope="row">L</th><td>1 2 3</td><td aria-hidden="true" class="celda-braille">⠇</td></tr>
+            <tr><th scope="row">M</th><td>1 3 4</td><td aria-hidden="true" class="celda-braille">⠍</td></tr>
+            <tr><th scope="row">N</th><td>1 3 4 5</td><td aria-hidden="true" class="celda-braille">⠝</td></tr>
+            <tr><th scope="row">O</th><td>1 3 5</td><td aria-hidden="true" class="celda-braille">⠕</td></tr>
+            <tr><th scope="row">P</th><td>1 2 3 4</td><td aria-hidden="true" class="celda-braille">⠏</td></tr>
+            <tr><th scope="row">Q</th><td>1 2 3 4 5</td><td aria-hidden="true" class="celda-braille">⠟</td></tr>
+            <tr><th scope="row">R</th><td>1 2 3 5</td><td aria-hidden="true" class="celda-braille">⠗</td></tr>
+            <tr><th scope="row">S</th><td>2 3 4</td><td aria-hidden="true" class="celda-braille">⠎</td></tr>
+            <tr><th scope="row">T</th><td>2 3 4 5</td><td aria-hidden="true" class="celda-braille">⠞</td></tr>
+            <tr><th scope="row">U</th><td>1 3 6</td><td aria-hidden="true" class="celda-braille">⠥</td></tr>
+            <tr><th scope="row">V</th><td>1 2 3 6</td><td aria-hidden="true" class="celda-braille">⠧</td></tr>
+            <tr><th scope="row">W</th><td>2 4 5 6</td><td aria-hidden="true" class="celda-braille">⠺</td></tr>
+            <tr><th scope="row">X</th><td>1 3 4 6</td><td aria-hidden="true" class="celda-braille">⠭</td></tr>
+            <tr><th scope="row">Y</th><td>1 3 4 5 6</td><td aria-hidden="true" class="celda-braille">⠽</td></tr>
+            <tr><th scope="row">Z</th><td>1 3 5 6</td><td aria-hidden="true" class="celda-braille">⠵</td></tr>
+          </tbody>
+        </table>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <ul>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto y horario</a></li>
+        <li><a href="aviso-privacidad.html">Aviso de privacidad</a></li>
+        <li><a href="terminos.html">Términos de uso</a></li>
+      </ul>
+      <p>Centro de Capacitación para Invidentes A. C., Durango.</p>
+    </div>
+  </footer>
+</body>
+</html>

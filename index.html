@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" href="assets/img/sello-cecapi-160.png">
+  <title>CECAPI, Centro de Capacitación para Invidentes</title>
+  <meta name="description" content="Centro de Capacitación para Invidentes A. C. en Durango: asociación civil sin fines de lucro con servicios gratuitos para personas ciegas y débiles visuales: niños, jóvenes y adultos.">
+  <link rel="preload" href="assets/fuentes/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/sitio.v7.css">
+  <link rel="stylesheet" href="assets/css/contenido.v1.css">
+  <link rel="stylesheet" href="assets/css/propuesta.v1.css">
+  <script src="assets/js/preferencias.v4.js"></script>
+  <script src="assets/js/lectura.v2.js" defer></script>
+  <script src="assets/js/validar.v1.js" defer></script>
+  <script src="assets/js/contenido.v2.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="./"><img src="assets/img/sello-cecapi-160.png" alt="" width="48" height="48">CECAPI</a>
+      <button type="button" id="abrir-ajustes" class="boton-ajustes" aria-expanded="false" aria-controls="panel-ajustes" hidden>Ajustes de lectura</button>
+      <nav class="navegacion" aria-label="Principal">
+        <ul>
+          <li><a href="./" aria-current="page">Inicio</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="gente.html">Nuestra gente</a></li>
+          <li><a href="familias.html">Familias</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="https://alia-invidentes.com/">Asistente ALIA</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div id="panel-ajustes" class="panel-ajustes" hidden>
+    <div class="contenedor">
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-texto">Tamaño del texto</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-texto">
+          <button type="button" id="texto-menos">Más chico</button>
+          <button type="button" id="texto-mas">Más grande</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-tema">Tema de color</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-tema">
+          <button type="button" data-tema-boton="auto" aria-pressed="true">Claro</button>
+          <button type="button" data-tema-boton="oscuro" aria-pressed="false">Oscuro</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-contraste">Contraste</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-contraste">
+          <button type="button" id="contraste" aria-pressed="false">Contraste alto</button>
+        </div>
+      </div>
+      <div class="bloque-ajuste">
+        <p class="rotulo" id="rotulo-voz">Lectura en voz alta</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-voz">
+          <button type="button" id="escuchar" aria-pressed="false">Escuchar esta página</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p id="aviso-ajustes" class="solo-lector" role="status"></p>
+  <div id="controles-lectura" class="barra-lectura" hidden>
+    <div class="contenedor">
+      <button type="button" id="lectura-repetir">Repetir párrafo</button>
+      <button type="button" id="lectura-siguiente">Siguiente párrafo</button>
+      <button type="button" id="lectura-detener">Detener lectura</button>
+    </div>
+  </div>
+
+  <main id="contenido" tabindex="-1">
+    <div class="franja">
+      <div class="contenedor">
+        <div>
+        <h1>Centro de Capacitación para Invidentes</h1>
+        <p id="lema">Asociación civil sin fines de lucro en Durango. Atiende a personas ciegas y débiles visuales: niños, jóvenes y adultos. Todos sus servicios son gratuitos.</p>
+        <p class="acciones"><a class="boton boton-principal" href="servicios.html">Ver servicios</a> <a class="boton" href="contacto.html">Cómo llegar</a></p>
+        </div>
+        <figure class="placa">
+          <img class="sello" src="assets/img/sello-cecapi.png" width="640" height="640" alt="Logotipo de CECAPI: una mano lee un libro abierto y un bastón blanco cruza debajo. Alrededor dice Centro de Capacitación para Invidentes, Durango.">
+          <svg class="braille" viewBox="0 0 154 48" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="4"/><circle cx="6" cy="16" r="3" class="vacio"/><circle cx="6" cy="26" r="3" class="vacio"/><circle cx="16" cy="6" r="4"/><circle cx="16" cy="16" r="3" class="vacio"/><circle cx="16" cy="26" r="3" class="vacio"/><circle cx="32" cy="6" r="4"/><circle cx="32" cy="16" r="3" class="vacio"/><circle cx="32" cy="26" r="3" class="vacio"/><circle cx="42" cy="6" r="3" class="vacio"/><circle cx="42" cy="16" r="4"/><circle cx="42" cy="26" r="3" class="vacio"/><circle cx="58" cy="6" r="4"/><circle cx="58" cy="16" r="3" class="vacio"/><circle cx="58" cy="26" r="3" class="vacio"/><circle cx="68" cy="6" r="4"/><circle cx="68" cy="16" r="3" class="vacio"/><circle cx="68" cy="26" r="3" class="vacio"/><circle cx="84" cy="6" r="4"/><circle cx="84" cy="16" r="3" class="vacio"/><circle cx="84" cy="26" r="3" class="vacio"/><circle cx="94" cy="6" r="3" class="vacio"/><circle cx="94" cy="16" r="3" class="vacio"/><circle cx="94" cy="26" r="3" class="vacio"/><circle cx="110" cy="6" r="4"/><circle cx="110" cy="16" r="4"/><circle cx="110" cy="26" r="4"/><circle cx="120" cy="6" r="4"/><circle cx="120" cy="16" r="3" class="vacio"/><circle cx="120" cy="26" r="3" class="vacio"/><circle cx="136" cy="6" r="3" class="vacio"/><circle cx="136" cy="16" r="4"/><circle cx="136" cy="26" r="3" class="vacio"/><circle cx="146" cy="6" r="4"/><circle cx="146" cy="16" r="3" class="vacio"/><circle cx="146" cy="26" r="3" class="vacio"/><text x="11" y="45">C</text><text x="37" y="45">E</text><text x="63" y="45">C</text><text x="89" y="45">A</text><text x="115" y="45">P</text><text x="141" y="45">I</text></svg>
+          <figcaption>Abajo, CECAPI escrito en braille.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="guia" aria-hidden="true"></div>
+
+    <div class="contenedor">
+      <ul class="hechos">
+        <li><strong>Gratuito</strong> Todos los servicios, sin costo.</li>
+        <li><strong>Todas las edades</strong> Niños, jóvenes y adultos.</li>
+        <li><strong>Ciegos y baja visión</strong> Capacitación y apoyo en Durango.</li>
+      </ul>
+
+      <section id="accesos" aria-labelledby="titulo-accesos">
+        <h2 id="titulo-accesos">¿Qué buscas?</h2>
+        <ul class="accesos">
+          <li><a href="servicios.html"><strong>Servicios</strong> <span>Quince talleres y apoyos, todos gratuitos.</span></a></li>
+          <li><a href="familias.html"><strong>Familias y maestros</strong> <span>Señales de alerta y abecedario braille.</span></a></li>
+          <li><a href="contacto.html"><strong>Contacto y horario</strong> <span>Dirección, teléfono y cómo llegar.</span></a></li>
+          <li><a href="historia.html"><strong>Historia</strong> <span>Quiénes somos.</span></a></li>
+          <li><a href="gente.html"><strong>Nuestra gente</strong> <span>Las personas de CECAPI.</span></a></li>
+          <li><a href="https://alia-invidentes.com/"><strong>Asistente ALIA</strong> <span>Pregunta por voz o por escrito.</span></a></li>
+        </ul>
+      </section>
+
+      <section id="asistente" aria-labelledby="titulo-asistente">
+        <h2 id="titulo-asistente">ALIA, asistente de voz y aplicaciones</h2>
+        <p>ALIA es el asistente con inteligencia artificial que se empezó a desarrollar con la afiliación del CECAPI y responde preguntas en español. Se puede usar desde el navegador, desde una app para Android y desde una app para Windows.</p>
+        <p><a class="boton boton-principal" href="https://alia-invidentes.com/">Abrir ALIA</a></p>
+        <p><a href="https://alia-invidentes.com/descargas.html">Descargar las apps para Android y Windows</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <ul>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto y horario</a></li>
+        <li><a href="aviso-privacidad.html">Aviso de privacidad</a></li>
+        <li><a href="terminos.html">Términos de uso</a></li>
+      </ul>
+      <p>Centro de Capacitación para Invidentes A. C., Durango.</p>
+    </div>
+  </footer>
+</body>
+</html>

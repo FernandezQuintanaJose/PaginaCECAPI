@@ -1,0 +1,52 @@
+/* Propuesta C, "Clara": portal ligero. Mucho blanco, un verde muy suave de fondo y tarjetas grandes
+   redondeadas. El verde fuerte queda para botones, enlaces y el pie. */
+
+:root:not([data-tema="oscuro"]):not([data-contraste="alto"]) {
+  --tinta: #13261c;
+  --suave: #f3faf5;
+  --borde: #d9ebe0;
+  --acento: #12663d;
+  --foco: #12663d;
+  --resalte: #dcf1e4;
+  --marino: #0f4d30;
+  --marino-2: #12663d;
+  --guia: #12663d;
+}
+
+.cabecera { border-top: 0; }
+.navegacion a { border: 0; border-radius: 999px; padding: 0.45rem 1rem; }
+.navegacion a:hover { background: var(--resalte); }
+.navegacion a[aria-current="page"] { background: var(--marino-2); color: var(--sobre-marino); }
+@media (min-width: 62rem) { .navegacion ul { margin: 0; } }
+
+/* Portada en verde muy suave, con el sello en un círculo grande. */
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .franja { background: radial-gradient(70% 120% at 90% 20%, #ffffff, transparent 70%), #e6f4eb; color: var(--tinta); }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .franja p { color: #2f4a3c; }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .franja h1 { color: var(--marino); }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .franja .boton { border-color: var(--marino-2); background: #ffffff; color: var(--marino); }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .franja .boton-principal { background: var(--marino-2); color: #ffffff; }
+.franja :focus-visible { outline-color: var(--foco); }
+.franja .boton, button, .boton { border-radius: 999px; }
+.placa { background: none; border: 0; padding: 0; }
+.sello { width: min(100%, 21rem); margin: 0 auto; padding: 1rem; box-shadow: 0 30px 60px rgba(15, 77, 48, 0.18); }
+.braille, .placa figcaption { display: none; }
+.guia { display: none; }
+
+/* Lo esencial: tres tarjetas completas sobre blanco, separadas de la portada (así el fondo verde no las parte).
+   La sección siguiente no pinta franja encima de su sombra. */
+main > .contenedor > #accesos { box-shadow: none; clip-path: none; }
+.hechos { gap: 1rem; border: 0 !important; margin-top: 2.5rem; }
+.hechos li, .hechos li:first-child { background: var(--papel); border: 1px solid var(--borde) !important; border-radius: 1.25rem; padding: 1.5rem; box-shadow: 0 14px 30px rgba(15, 77, 48, 0.1); }
+
+main > .contenedor > section > h2::after { width: 2.5rem; border-radius: 999px; }
+.accesos a { border: 1px solid var(--borde); border-radius: 1.25rem; padding: 1.5rem; box-shadow: 0 10px 24px rgba(15, 77, 48, 0.08); }
+.accesos a:hover { border-color: var(--marino-2); }
+.lista-servicios li { border: 1px solid var(--borde); border-radius: 999px; padding-left: 1.5rem; }
+.lista-servicios li.detallado { border-radius: 1.25rem; }
+#contacto-datos, .cita { border-radius: 1.25rem; }
+.pendiente { border-radius: 1rem; }
+
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .titulo-pagina { background: #e6f4eb; color: var(--marino); text-align: center; }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .titulo-pagina p { color: #2f4a3c; }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) #asistente .boton-principal { background: #ffffff; border-color: #ffffff; color: #0f4d30; }
+:root:not([data-contraste="alto"]):not([data-tema="oscuro"]) .cita footer { color: #bfe8cf; }
