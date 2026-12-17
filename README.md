@@ -14,7 +14,7 @@ La ficha del proyecto está en `docs/FICHA.md` y las reglas comunes del ecosiste
 | `404.html` | Página de error. Usa `<base href="/">` (dominio propio `cecapi-dgo.com`, ver `CNAME`) |
 | `assets/css/sitio.v7.css` | Estilos. Colores en variables de `:root`, con tema oscuro y contraste alto |
 | `assets/js/preferencias.v4.js` | Tema (automático, claro u oscuro), tamaño de texto y contraste alto (se guardan solo en el navegador) |
-| `assets/js/lectura.v2.js` | Botón "Escuchar esta página" con la voz del navegador |
+| `assets/js/lectura.v3.js` | Botón "Escuchar esta página" con la voz del navegador |
 | `assets/fuentes/` | Atkinson Hyperlegible, licencia SIL OFL 1.1 (`LICENCIA-OFL.txt`) |
 | `assets/js/galeria.v3.js` | Collage de fotos: lee `datos/galeria.v1.json` |
 | `datos/galeria.v1.json` | Lista de fotos (vacía por ahora). Cada foto: archivo, descripción, pie, sección y autorización si aparecen personas |
